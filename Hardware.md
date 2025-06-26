@@ -1,4 +1,4 @@
-# 🛠️ Overview
+## 🛠️ Overview
 
 This is the hardware chapter. It covers the physical components developed, built, or tested in this project.
 
