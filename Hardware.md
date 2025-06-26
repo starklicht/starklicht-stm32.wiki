@@ -1,10 +1,10 @@
-## 🛠️ Overview
+## Overview 🛠️
 
 This is the hardware chapter. It covers the physical components developed, built, or tested in this project.
 
 ---
 
-## 📦 3D Printing
+## 3D Printing 📦
 
 > **Status:** ⏳ In Progress
 
@@ -14,6 +14,14 @@ xxx
 
 ---
 
-## 🔌 PCB (Printed Circuit Boards)
+## Electronics 🔌
 
 xxx
+
+### Wiring
+
+### PCB
+
+---
+
+## Assembly
