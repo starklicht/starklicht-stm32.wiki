@@ -28,3 +28,5 @@ Each Color Point used in the **Animation Message** (ID: `1`) has the following 5
 | `+1` | Green | 1 Byte | Green channel (0-255) |
 | `+2` | Blue | 1 Byte | Blue channel (0-255) |
 | `+3, +4` | Position | 2 Bytes | 16-bit integer representing the point's position on the gradient (0-1000, which is `position * 10`). |
+
+## Building and Installing on the Microcontroller
