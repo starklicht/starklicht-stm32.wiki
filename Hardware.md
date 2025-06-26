@@ -17,7 +17,7 @@ Back:
 ![grafik](https://github.com/user-attachments/assets/993f00fb-187a-4060-b4b2-2c4b9bea52e7)
 
 
-[Download both on Cults3D!](https://cults3d.com/de/benutzer/Starklicht/3d-modelle)
+⬇️💾 [Download both on Cults3D!](https://cults3d.com/de/benutzer/Starklicht/3d-modelle)
 
 Back:
 
