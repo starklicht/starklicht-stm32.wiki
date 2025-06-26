@@ -1,86 +1,30 @@
 ## Description
-We will document the Software here.
-### Message API Reference
+
+## Software API Reference 📡
+
+This document outlines the software messaging API for controlling the Starklicht device.
 
 All multi-byte values are encoded in **Big Endian** format.
 
-#### **1. Color Message (ID: `0`)**
-Sets a solid color.
+### API Message Overview
 
-| Byte | Field | Description |
-| :--- | :---- | :--- |
-| 0 | ID | `0` |
-| 1 | Red | Red channel (0-255) |
-| 2 | Green | Green channel (0-255) |
-| 3 | Blue | Blue channel (0-255) |
-
-*   **Example (Set color to Blue):** `[0, 0, 0, 255]`
+| ID | Message Name | Description | Payload Structure (Bytes) | Example (Byte Array) |
+|:---|:---|:---|:---|:---|
+| `0` | **Set Color** 🎨 | Sets the lamp to a single solid color. | `[ID, Red, Green, Blue]`<br>• `Red`: 0-255<br>• `Green`: 0-255<br>• `Blue`: 0-255 | Set to Blue: <br>`[0, 0, 0, 255]` |
+| `1` | **Send Animation** ✨ | Plays a gradient animation with multiple color points. | `[ID, Interp, Time, Dur(m), Dur(s), Dur(cs), N, ...Points]`<br>• `Interp`: `0`=Linear, `1`=Ease<br>• `Time`: `0`=Once, `1`=Repeat, `2`=Mirror<br>• `Dur(m/s/cs)`: Mins/Secs/Centisecs<br>• `N`: Number of Color Points<br>• `Points`: `N` blocks of Color Point data (5 bytes each, see below) | *Payload Dependant* |
+| `2` | **Set Brightness** ☀️ | Adjusts the overall brightness percentage. | `[ID, Brightness]`<br>• `Brightness`: 0-100 | Set to 50% Brightness: <br>`[2, 50]` |
+| `3` | **Fade** ⏱️ | Fades to a target color over a specified duration. | `[ID, Dur(16-bit), R, G, B, Ease]`<br>• `Dur`: 16-bit duration in milliseconds<br>• `R,G,B`: Target color (0-255)<br>• `Ease`: `1` for ease, `0` for linear | Fade to purple over 1.5s: <br>`[3, 5, 220, 128, 0, 128, 1]` |
+| `4` | **Save/Load Preset** 💾 | Saves the current state to a preset button or loads from one. | `[ID, Save Flag, Index]`<br>• `Save Flag`: `1`=Save, `0`=Load<br>• `Index`: Button index (0-3) | Save to Button 1: `[4, 1, 0]` <br>Load from Button 2: `[4, 0, 1]` |
 
 ---
 
-#### **2. Animation Message (ID: `1`)**
-Sends a color gradient animation.
+### Animation Color Point Structure
 
-| Bytes | Field | Description |
-| :--- | :--- | :--- |
-| 0 | ID | `1` |
-| 1 | Interpolation | `0`=Linear, `1`=Ease |
-| 2 | Time Factor | `0`=Once, `1`=Repeat, `2`=Mirror |
-| 3 | Duration (Mins) | Duration minutes part (0-59) |
-| 4 | Duration (Secs) | Duration seconds part (0-59) |
-| 5 | Duration (Centis) | Duration milliseconds/10 (0-99) |
-| 6 | Color Point Count | Number of color points (`N`) that follow |
-| 7+ | Color Points | `N` blocks of Color Point data (5 bytes each) |
+Each Color Point used in the **Animation Message** (ID: `1`) has the following 5-byte structure.
 
-**Color Point Structure (5 bytes per point):**
-
-| Offset | Field | Description |
-| :--- | :--- | :--- |
-| +0 | Red | Red channel (0-255) |
-| +1 | Green | Green channel (0-255) |
-| +2 | Blue | Blue channel (0-255) |
-| +3, +4 | Position | 16-bit integer (`position * 1000`) |
-
----
-
-#### **3. Brightness Message (ID: `2`)**
-Sets the overall brightness.
-
-| Byte | Field | Description |
-| :--- | :--- | :--- |
-| 0 | ID | `2` |
-| 1 | Brightness | Brightness value (0-100) |
-
-*   **Example (Set brightness to 50%):** `[2, 50]`
-
----
-
-#### **4. Fade Message (ID: `3`)**
-Fades to a target color over a duration.
-
-| Byte | Field | Description |
-| :--- | :--- | :--- |
-| 0 | ID | `3` |
-| 1, 2 | Duration | 16-bit duration in milliseconds |
-| 3 | Red | Target Red channel (0-255) |
-| 4 | Green | Target Green channel (0-255) |
-| 5 | Blue | Target Blue channel (0-255) |
-| 6 | Ease Flag | `1` for ease, `0` for linear |
-
-*   **Example (Fade to purple over 1.5s):** `[3, 5, 220, 128, 0, 128, 1]`
-
----
-
-#### **5. Save/Load Message (ID: `4`)**
-Saves the current state to a preset button or loads a state from it.
-
-| Byte | Field | Description |
-| :--- | :--- | :--- |
-| 0 | ID | `4` |
-| 1 | Save Flag | `1` to **save**, `0` to **load** |
-| 2 | Button Index | The button index to use (0-3) |
-
-*   **Example (Save to Button 1):** `[4, 1, 0]`
-*   **Example (Load from Button 2):** `[4, 0, 1]`
-
----
+| Offset | Field | Size | Description |
+|:---|:---|:---|:---|
+| `+0` | Red | 1 Byte | Red channel (0-255) |
+| `+1` | Green | 1 Byte | Green channel (0-255) |
+| `+2` | Blue | 1 Byte | Blue channel (0-255) |
+| `+3, +4` | Position | 2 Bytes | 16-bit integer representing the point's position on the gradient (0-1000, which is `position * 10`). |
