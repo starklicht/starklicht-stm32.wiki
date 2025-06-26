@@ -4,9 +4,7 @@ This is the hardware chapter. It covers the physical components developed, built
 
 The assembled Lamp will look like this:
 
-<img src="https://github.com/user-attachments/assets/e63e9563-728e-4d51-a5c6-8200633d01cf" style="max-width:300px;">
-
-<img src="https://github.com/user-attachments/assets/5c13c08a-0205-4aa2-aeeb-ff29e883beee" style="max-width:300px;">
+![grafik](https://github.com/user-attachments/assets/2f3ec6de-a577-48fb-b706-0220e882b243)
 
 ---
 
