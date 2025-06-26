@@ -2,6 +2,10 @@
 
 This is the hardware chapter. It covers the physical components developed, built, or tested in this project.
 
+The assembled Lamp will look like this:
+
+
+
 ---
 
 ## 3D Printing 📦
@@ -10,7 +14,7 @@ This is the hardware chapter. It covers the physical components developed, built
 
 Front:
 
-![grafik](https://github.com/user-attachments/assets/934bf643-c62a-4630-9abe-5aa643333244)
+<img src="https://github.com/user-attachments/assets/934bf643-c62a-4630-9abe-5aa643333244" style="max-width: 200px">
 
 Back:
 
