@@ -29,4 +29,54 @@ Each Color Point used in the **Animation Message** (ID: `1`) has the following 5
 | `+2` | Blue | 1 Byte | Blue channel (0-255) |
 | `+3, +4` | Position | 2 Bytes | 16-bit integer representing the point's position on the gradient (0-1000, which is `position * 10`). |
 
-## Building and Installing on the Microcontroller
+## Architecture
+
+The firmware is built upon a modular architecture that separates concerns and promotes code reusability. The main components are:
+
+*   **Main Application:** The entry point of the application, responsible for initializing the hardware and starting the main loop.
+*   **Controller:** The central logic unit that coordinates the different modules of the application.
+*   **Display:** Manages the graphical user interface on the OLED display, utilizing the u8g2 library.
+*   **Animation:** Handles the creation and playback of complex lighting animations.
+*   **Battery:** Monitors the battery level and provides power management functionalities.
+*   **Messaging:** Implements the communication protocol for receiving commands over Bluetooth Low Energy (BLE).
+*   **EEPROM:** Provides non-volatile memory storage for saving and loading presets.
+
+## Modules
+
+### `starklicht_library`
+
+This library contains the core logic of the Starklicht firmware. It is designed to be portable and can be used in other projects as well.
+
+*   **`animator.h` / `animator.cpp`:** Manages the playback of animations, including color gradients and fades.
+*   **`ButtonController.h` / `ButtonController.cpp`:** Handles button inputs and events.
+*   **`color.h`:** Defines data structures and functions for color manipulation.
+*   **`controller.h` / `controller.cpp`:** The main controller of the application, responsible for coordinating all the other modules.
+*   **`CurrentSensor.h` / `CurrentSensor.cpp`:** Reads data from the current sensor to monitor power consumption.
+*   **`display.h` / `display.cpp`:** Provides a high-level interface for drawing on the OLED display.
+*   **`fan_control.h` / `fan_control.cpp`:** Controls the speed of the cooling fan based on the temperature of the LEDs.
+*   **`FlashEEPROM.h` / `FlashEEPROM.cpp`:** Implements an EEPROM-like interface using the flash memory of the microcontroller.
+*   **`interpolator.h` / `interpolator.cpp`:** Provides different interpolation methods for smooth animations.
+*   **`keyframe.h` / `keyframe.cpp`:** Defines the data structure for keyframes, which are used to create complex animations.
+*   **`message_manager.h` / `message.h` / `message.cpp`:** Parses and handles incoming messages from the BLE interface.
+*   **`OneButton.h` / `OneButton.cpp`:** A library for debouncing and handling button presses.
+*   **`poti_input.h` / `poti_input.cpp`:** Reads the value of the potentiometer for adjusting brightness and other parameters.
+*   **`runningtimecalculation.h` / `runningtimecalculation.cpp`:** Calculates the remaining running time based on the current power consumption.
+*   **`serialization.h` / `serialization.cpp`:** Provides functions for serializing and deserializing data for storage in the EEPROM.
+
+### `u8g2`
+
+This is a popular library for controlling monochrome OLED and LCD displays. It is used by the `display` module to draw the user interface.
+
+## Key Concepts
+
+### Animations
+
+Animations are created by defining a series of keyframes. Each keyframe has a color and a position in time. The `animator` module interpolates between these keyframes to create smooth transitions.
+
+### Messaging
+
+The firmware uses a custom messaging protocol to receive commands over BLE. The protocol is designed to be lightweight and efficient, with a focus on minimizing the size of the messages.
+
+### Presets
+
+The current state of the lamp, including the selected color or animation, can be saved to one of four preset buttons. These presets are stored in the flash memory and can be recalled at any time.
