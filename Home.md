@@ -1,5 +1,11 @@
 # Welcome to the Starklicht Wiki 💡
 
+## About this Wiki
+
+This is the Wiki for the `Hardware` and `Microcontroller`. It will be updated with _Electronic Schematics_ and _3D Printeable_ files in the following days. Stay tuned!
+
+[Visit the App Repo](github.com/starklicht/starklicht-app)
+
 ## About the Project
 
 Starklicht is a powerful and versatile lighting solution developed by creators Jannis and Tobi. Initially designed as a high-intensity lamp for a friend, the project evolved into a sophisticated, app-controlled lighting system. It gained traction among filmmakers 🎬 seeking affordable yet powerful equipment and was successfully used in various creative productions.
