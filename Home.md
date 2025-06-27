@@ -29,10 +29,11 @@ Starklicht offers a unique and highly effective hybrid control system:
 
 ### 3. Designed for Professional, Battery-Powered Use 🔋
 The project was clearly designed for real-world production environments where power isn't always guaranteed:
-*   **Industry-Standard Power:** Designed to be powered by **V-mount batteries**, the standard for professional film equipment, ensuring seamless integration into existing gear workflows.
+*   **Industry-Standard Power:** Designed to be powered by **[V-mount batteries](https://youtu.be/zwAgzI9GIvo?si=fchEp6K2CtWoB1aQ)**, the standard for professional film equipment, ensuring seamless integration into existing gear workflows.
 *   **Complete Power Management:** It actively monitors battery voltage and current consumption.
 *   **Remaining Runtime Calculation:** The firmware calculates and displays the estimated remaining runtime, so you're never caught by surprise.
 *   **Thermal Management:** With a dedicated fan control system, Starklicht can safely manage high-power LEDs without overheating, ensuring reliability during long shoots.
+*   **Bowens Mount:** A 3D Printed, integrated [Bowens Mount](https://youtu.be/xdcqoKLByec?si=OuRkl3FwU5621zWE) allows you to connect Soft Boxes, Lenses and other adapters to the light! 
 
 ### 4. An Open, Accessible Alternative to Industry Giants 🛠️
 This is where Starklicht truly shines. While industry workhorses from companies like **ARRI** or **Aputure** offer incredible quality, their high cost and proprietary nature create a significant barrier to entry. Starklicht disrupts this model:
