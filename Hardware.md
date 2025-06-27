@@ -34,7 +34,7 @@ xxx
 *   **Microcontroller:** STM32F401CCU6 Blackpill Board
 *   **Display:** 1.3" 128x64 OLED Display (SH1106 Driver)
 *   **Bluetooth Module:** HM-10 BLE Module
-*   **LEDs:** High-power RGB LEDs
+*   **LEDs:** High-power RGB LEDs - 100W, but up to 150W is possible
 *   **Potentiometers:** For manual control of color and brightness
 *   **Buttons:** For preset selection and other functions
 *   **Fan:** For cooling the LEDs and driver
