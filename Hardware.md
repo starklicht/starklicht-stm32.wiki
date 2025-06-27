@@ -20,7 +20,7 @@ Back:
 
 <img src="https://github.com/user-attachments/assets/993f00fb-187a-4060-b4b2-2c4b9bea52e7" style="max-width:200px;">
 
-⬇️💾 [Download both on Cults3D!](https://cults3d.com/de/benutzer/Starklicht/3d-modelle)
+⬇️💾 [Download both in the Repo](https://github.com/starklicht/starklicht-stm32/3d-print)
 
 Back:
 
