@@ -56,7 +56,7 @@ Documentation of all Components.
 
 The PCB can be ordered with soldered components! [Download Hardware files on Cults3D](https://cults3d.com/de/modell-3d/gadget/starklicht)
 
-To order with Soldered Components, extract `BOM_PAP`. The names are equal to the *Gerber*-Files. 
+To order with Soldered Components, extract `BOM_PAP`. The names are equal to the *Gerber*-Files. Guide: https://jhdpcb.com/blog/essential-pcb-bom-guide/
 
 We have 3 different PCB Types:
 
