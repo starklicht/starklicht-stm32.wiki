@@ -38,7 +38,7 @@ This is the main controller board for the Starklicht. It houses the microcontrol
 *   **MAX4080TASA:** A current sense amplifier.
 *   **Connectors:** Various connectors for the display, buttons, Bluetooth module, and LED drivers.
 
-** Schematics **
+**Schematics**
 
 ![black-pill-schema](https://github.com/user-attachments/assets/8d0581ba-13cb-4767-9480-61a4cd46904d)
 
@@ -57,7 +57,7 @@ This is a two-stage constant current LED driver. You will need three of these bo
 *   **Connectors:** Headers for stacking the boards.
 
 
-** Schematics **
+**Schematics**
 
 ![led-driver-black-pill-schema](https://github.com/user-attachments/assets/99a47984-1e3d-4e18-8ad0-ccdacd288173)
 
