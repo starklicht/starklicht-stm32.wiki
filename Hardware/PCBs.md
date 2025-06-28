@@ -2,6 +2,8 @@
 
 ⬇️💾 [Download Hardware files on Cults3D](https://cults3d.com/de/modell-3d/gadget/starklicht)
 
+You also find Schemas in this document. PDF in the Cults3D Link.
+
 > **Note**: PCB Documentation is a work in progress!
 
 The PCBs can be ordered with pre-soldered components. You can [Download the Hardware files on Cults3D](https://cults3d.com/de/modell-3d/gadget/starklicht).
@@ -36,6 +38,11 @@ This is the main controller board for the Starklicht. It houses the microcontrol
 *   **MAX4080TASA:** A current sense amplifier.
 *   **Connectors:** Various connectors for the display, buttons, Bluetooth module, and LED drivers.
 
+** Schematics **
+
+![black-pill-schema](https://github.com/user-attachments/assets/8d0581ba-13cb-4767-9480-61a4cd46904d)
+
+
 ### LED Driver (`Gerber_PCB_Two_stage LED DRIVER.zip`)
 
 This is a two-stage constant current LED driver. You will need three of these boards, one for each color channel (Red, Green, and Blue). They are designed to be stacked on top of the controller board.
@@ -48,3 +55,9 @@ This is a two-stage constant current LED driver. You will need three of these bo
 *   **LM3406HVMHX:** A constant current buck regulator.
 *   **NCE6020AK:** A 60V N-Channel MOSFET.
 *   **Connectors:** Headers for stacking the boards.
+
+
+** Schematics **
+
+![led-driver-black-pill-schema](https://github.com/user-attachments/assets/99a47984-1e3d-4e18-8ad0-ccdacd288173)
+
