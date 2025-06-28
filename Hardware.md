@@ -24,19 +24,18 @@ Back:
 
 <img src="https://github.com/user-attachments/assets/993f00fb-187a-4060-b4b2-2c4b9bea52e7" style="max-width:200px;">
 
+### Printing
 
-Back:
+We recommend printing with `PLA+` - it is heat resistant and durable enough for the Starklicht!
 
-xxx
+### Weight, Price for 3D Print
+
+All files combined weigh around 300g. Assuming 1kg of `PLA+` costs 20€, the 3D Print cost is around 6€ for one lamp.
 
 ---
 
 
 ## Components
-
-### Price for All
-
-> **Note**: Will add the price of a Starklicht in total here soon.
 
 ### PCB
 
