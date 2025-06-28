@@ -4,7 +4,7 @@
 
 The PCBs can be ordered with pre-soldered components. You can [Download the Hardware files on Cults3D](https://cults3d.com/de/modell-3d/gadget/starklicht).
 
-To order the PCBs with components, you will need the Bill of Materials (BOM) and Pick and Place (PnP) files. These can be found in the [[Bill of Materials|Hardware/Bill-of-Materials]] section. For a guide on how to use these files, see [this JHD PCB blog post](https://jhdpcb.com/blog/essential-pcb-bom-guide/).
+To order the PCBs with components, you will need the Bill of Materials (BOM) and Pick and Place (PnP) files. These can be found in the [[Bill of Materials|Bill-of-Materials]] section. For a guide on how to use these files, see [this JHD PCB blog post](https://jhdpcb.com/blog/essential-pcb-bom-guide/).
 
 There are three types of PCBs in this project:
 
