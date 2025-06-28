@@ -53,9 +53,14 @@ All files combined weigh around 300g. Assuming 1kg of `PLA+` costs 20€, the 3D
 > **Note**: PCB Documentation is work in progress!
 
 The PCB can be ordered with soldered components! [Download Hardware files on Cults3D](https://cults3d.com/de/modell-3d/gadget/starklicht)
-You need 1 Main PCB and 3 Driver PCB's.
 
-### 
+We have 3 different PCB Types:
+
+### **Gerber_PCB_LED_HOLDER.zip**
+<img width="531" alt="grafik" src="https://github.com/user-attachments/assets/458f4083-1af9-4632-ae07-c9b93ecc9560" />
+#### Description
+Solder your LED on top of this PCB.
+
 
 ### Other stuff
 *   **Microcontroller:** STM32F401CCU6 Blackpill Board
