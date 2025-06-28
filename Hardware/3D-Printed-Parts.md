@@ -1,5 +1,7 @@
 ## 3D Printing 📦
 
+⬇️💾 [Download Hardware files on Cults3D](https://cults3d.com/de/modell-3d/gadget/starklicht)
+
 3D printing is used to create the following parts:
 
 ### Main Housing / Starklicht
