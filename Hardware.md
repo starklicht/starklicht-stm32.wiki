@@ -1,5 +1,7 @@
 ## Overview 🛠️
 
+This is a WIP document. We are adding circuit diagrams etc in the next days.
+
 This is the hardware chapter. It covers the physical components developed, built, or tested in this project.
 
 The assembled Lamp will look like this:
