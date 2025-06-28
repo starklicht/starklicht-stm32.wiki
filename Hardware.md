@@ -1,5 +1,7 @@
 ## Overview 🛠️
 
+⬇️💾 [Download Hardware files on Cults3D!(https://cults3d.com/de/modell-3d/gadget/starklicht)
+
 This is a WIP document. We are adding circuit diagrams etc in the next days.
 
 This is the hardware chapter. It covers the physical components developed, built, or tested in this project.
@@ -22,7 +24,6 @@ Back:
 
 <img src="https://github.com/user-attachments/assets/993f00fb-187a-4060-b4b2-2c4b9bea52e7" style="max-width:200px;">
 
-⬇️💾 [Download both in the Repo](https://github.com/starklicht/starklicht-stm32/tree/main/3d-print)
 
 Back:
 
