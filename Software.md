@@ -83,8 +83,9 @@ The current state of the lamp, including the selected color or animation, can be
 
 ### Message Framing
 
-Messages are framed using a specific protocol to ensure reliable transmission. Each message is terminated by an **end marker**, which is a newline character (`\n`). Additionally, a special **escape character** (`0`) is used to escape any occurrences of the end marker or the escape character itself within the message payload. This prevents misinterpretation of data as message delimiters.
+Messages are framed using a specific protocol to ensure reliable transmission. Each message is terminated by an **end marker**, which is a two-byte sequence: the escape character (`0x00`) followed by a newline character (`0x0A`). Additionally, a special **escape character** (`0x00`) is used to escape any occurrences of the end marker or the escape character itself within the message payload. This prevents misinterpretation of data as message delimiters.
 
 **Example:**
 If the payload contains the byte `0x0A` (newline character), it will be escaped to `0x00 0x0A`.
 If the payload contains the byte `0x00` (escape character), it will be escaped to `0x00 0x00`.
+
