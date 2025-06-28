@@ -16,6 +16,8 @@ The assembled Lamp will look like this:
 
 3D printing is used to create the following parts:
 
+### Main Housing / Starklicht
+
 Front:
 
 - **LED-HOUSE.3mf**: The front of the Starklicht. Print like this:
@@ -26,16 +28,11 @@ Front:
 
 <img width="565" alt="grafik" src="https://github.com/user-attachments/assets/58f8b604-e00a-41d2-8abf-20f5825824f1" />
 
-# 3D Print Files
-
-
-
-- **Bohrschablone.3mf**: Description for Bohrschablone.3mf
-- **FAN_Schutz.3mf**: Description for FAN_Schutz.3mf
-- **LED-HOUSE.3mf**: Description for LED-HOUSE.3mf
-- **Raster.3mf**: Description for Raster.3mf
-- **Schutz_LED.3mf**: Description for Schutz_LED.3mf
-- **SCHUTZGLAS.3mf**: Description for SCHUTZGLAS.3mf
+### Utilities (optional)
+- **Bohrschablone.3mf**: Use this for drilling holes into the LED Cooling Unit
+- **FAN_Schutz.3mf**: Can be installed on the Fan to protect it
+- **Schutz_LED.3mf**: Bowens mount Adapter to put on your Starklicht so you can carry it. Protects the LED
+- **SCHUTZGLAS.3mf**: **TODO**
 
 
 ### Printing
