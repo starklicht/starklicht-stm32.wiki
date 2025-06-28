@@ -70,9 +70,14 @@ Solder your LED on top of this PCB. Cost: 5€.
 
 This is the main Controller Component.
 
+<img width="580" alt="grafik" src="https://github.com/user-attachments/assets/0316a87a-8fef-42f9-9b55-5a24d3606644" />
+
 ### Gerber_PCB_Two_stage LED DRIVER.zip - Driver
 
-Single Plug and Play Driver. You need three of those. They will be stacked onto the Controller-Component
+Single Plug and Play Driver. You need 3x of those. They will be stacked onto the Controller-Component
+
+<img width="225" alt="grafik" src="https://github.com/user-attachments/assets/117126d3-325a-4a7b-a28b-52f53de69ae2" />
+
 
 
 
