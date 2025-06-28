@@ -18,11 +18,25 @@ The assembled Lamp will look like this:
 
 Front:
 
-<img src="https://github.com/user-attachments/assets/934bf643-c62a-4630-9abe-5aa643333244" style="max-width:200px;">
+- **LED-HOUSE.3mf**: The front of the Starklicht. Print like this:
 
-Back:
+<img width="473" alt="grafik" src="https://github.com/user-attachments/assets/96230151-fec7-49fc-895d-f5ccdd608a58" />
 
-<img src="https://github.com/user-attachments/assets/993f00fb-187a-4060-b4b2-2c4b9bea52e7" style="max-width:200px;">
+- **Back_plate.3mf**: The back Part of the Starklicht. Print like this:
+
+<img width="565" alt="grafik" src="https://github.com/user-attachments/assets/58f8b604-e00a-41d2-8abf-20f5825824f1" />
+
+# 3D Print Files
+
+
+
+- **Bohrschablone.3mf**: Description for Bohrschablone.3mf
+- **FAN_Schutz.3mf**: Description for FAN_Schutz.3mf
+- **LED-HOUSE.3mf**: Description for LED-HOUSE.3mf
+- **Raster.3mf**: Description for Raster.3mf
+- **Schutz_LED.3mf**: Description for Schutz_LED.3mf
+- **SCHUTZGLAS.3mf**: Description for SCHUTZGLAS.3mf
+
 
 ### Printing
 
@@ -44,7 +58,7 @@ All files combined weigh around 300g. Assuming 1kg of `PLA+` costs 20€, the 3D
 The PCB can be ordered with soldered components! [Download Hardware files on Cults3D](https://cults3d.com/de/modell-3d/gadget/starklicht)
 You need 1 Main PCB and 3 Driver PCB's.
 
-The Main PCB is the controlling unit. The Driver PCB's connect to the three different LED's (RGB). 
+### 
 
 ### Other stuff
 *   **Microcontroller:** STM32F401CCU6 Blackpill Board
