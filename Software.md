@@ -80,3 +80,11 @@ The firmware uses a custom messaging protocol to receive commands over BLE. The 
 ### Presets
 
 The current state of the lamp, including the selected color or animation, can be saved to one of four preset buttons. These presets are stored in the flash memory and can be recalled at any time.
+
+### Message Framing
+
+Messages are framed using a specific protocol to ensure reliable transmission. Each message is terminated by an **end marker**, which is a newline character (`\n`). Additionally, a special **escape character** (`0`) is used to escape any occurrences of the end marker or the escape character itself within the message payload. This prevents misinterpretation of data as message delimiters.
+
+**Example:**
+If the payload contains the byte `0x0A` (newline character), it will be escaped to `0x00 0x0A`.
+If the payload contains the byte `0x00` (escape character), it will be escaped to `0x00 0x00`.
