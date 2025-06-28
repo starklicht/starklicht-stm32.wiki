@@ -48,19 +48,32 @@ All files combined weigh around 300g. Assuming 1kg of `PLA+` costs 20€, the 3D
 
 ## Components
 
+Documentation of all Components.
+
 ### PCB
 
 > **Note**: PCB Documentation is work in progress!
 
 The PCB can be ordered with soldered components! [Download Hardware files on Cults3D](https://cults3d.com/de/modell-3d/gadget/starklicht)
 
+To order with Soldered Components, extract `BOM_PAP`. The names are equal to the *Gerber*-Files. 
+
 We have 3 different PCB Types:
 
-### **Gerber_PCB_LED_HOLDER.zip**
+### Gerber_PCB_LED_HOLDER.zip - LED Mount
+
+Solder your LED on top of this PCB. Cost: 5€.
+
 <img width="531" alt="grafik" src="https://github.com/user-attachments/assets/458f4083-1af9-4632-ae07-c9b93ecc9560" />
 
-#### Description
-Solder your LED on top of this PCB.
+### Gerber_PCB_Black pill PCB.zip - Controller
+
+This is the main Controller Component.
+
+### Gerber_PCB_Two_stage LED DRIVER.zip - Driver
+
+Single Plug and Play Driver. You need three of those. They will be stacked onto the Controller-Component
+
 
 
 ### Other stuff
