@@ -2,7 +2,7 @@
 
 Based on photos, we are showing you how to assemble the Starklicht. Stay tuned, we will add captions soon.
 
-<img src="assembly/1.jpeg">
+![](assembly/1.jpeg)
 ![](assembly/2.jpeg)
 ![](assembly/3.jpeg)
 ![](assembly/4.jpeg)
