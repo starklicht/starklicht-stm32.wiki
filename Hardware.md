@@ -34,6 +34,16 @@ xxx
 
 ## Components
 
+### PCB
+
+> **Note**: PCB Documentation is work in progress!
+
+The PCB can be ordered with soldered components! [Download Hardware files on Cults3D](https://cults3d.com/de/modell-3d/gadget/starklicht)
+You need 1 Main PCB and 3 Driver PCB's.
+
+The Main PCB is the controlling unit. The Driver PCB's connect to the three different LED's (RGB). 
+
+### Other stuff
 *   **Microcontroller:** STM32F401CCU6 Blackpill Board
 *   **Display:** 1.3" 128x64 OLED Display (SH1106 Driver)
 *   **Bluetooth Module:** HM-10 BLE Module
@@ -41,8 +51,21 @@ xxx
 *   **Potentiometers:** For manual control of color and brightness
 *   **Buttons:** For preset selection and other functions
 *   **Fan:** For cooling the LEDs and driver
-*   **Current Sensor:** To monitor power consumption
-*   **Temperature Sensors:** To monitor the temperature of the LEDs and driver
+
+| Item | Quantity | Price | Link |
+|---|---|---|---|
+| LED Chip | 1x | 14,39€ | https://s.click.aliexpress.com/e/_oprMmIw |
+| Heatsink | 1x | 12,89€ | https://s.click.aliexpress.com/e/_on2E0BM |
+| 80mm Fan | 1x | 4,89€ | https://s.click.aliexpress.com/e/_olkT2km |
+| Potentiometer | 4x | 2,35€ | https://s.click.aliexpress.com/e/_onYGbyi |
+| Knobs for Potentiometer | 4x | 2,49€ (price for 5) / 0,99€ per piece | https://s.click.aliexpress.com/e/_okDuWls <br> https://s.click.aliexpress.com/e/_opUH0wi |
+| On/Off Switch | 1x | 0,61€ | https://de.aliexpress.com/item/1005008207504066.html |
+| Program Switch | 4x | (price unknown, link to be updated) | https://s.click.aliexpress.com/e/_opUH0wi |
+| V-Mount Adapter | 1x | 16,19€ | https://s.click.aliexpress.com/e/_oClvyRk |
+| Alternative: 18V Power Tool Battery (e.g., Bosch, Milwaukee) | (OPTIONAL) | - | - |
+| Cables and Connectors for LED and Buttons | approx. 10x | 0,99€ for 10 | https://s.click.aliexpress.com/e/_olKrh9U |
+| Optional for quick LED change (RGB + Temp in one cable) | - | 1,99€ | https://s.click.aliexpress.com/e/_opXZgh0 |
+| Bluetooth Module (e.g., for app control) | - | 3,99€ | https://s.click.aliexpress.com/e/_oDjaQMS |
 
 ## Pinout and Wiring
 
