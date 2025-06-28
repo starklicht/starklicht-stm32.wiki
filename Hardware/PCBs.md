@@ -24,6 +24,9 @@ This PCB is used to mount the high-power LED. It also includes a temperature sen
 *   **NTC:** A thermistor to monitor the LED temperature.
 *   **XH-8_FLAT:** An 8-pin connector.
 
+**Schematics**
+![Schematic_LED-Halter-einfach_2025-06-28](https://github.com/user-attachments/assets/c693cb15-bd7e-47e8-9bc1-a1287be12b23)
+
 ### Controller (`Gerber_PCB_Black pill PCB.zip`)
 
 This is the main controller board for the Starklicht. It houses the microcontroller, power regulation circuitry, and connectors for all the peripherals.
