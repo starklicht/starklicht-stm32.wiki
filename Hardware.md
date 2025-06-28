@@ -58,6 +58,7 @@ We have 3 different PCB Types:
 
 ### **Gerber_PCB_LED_HOLDER.zip**
 <img width="531" alt="grafik" src="https://github.com/user-attachments/assets/458f4083-1af9-4632-ae07-c9b93ecc9560" />
+
 #### Description
 Solder your LED on top of this PCB.
 
