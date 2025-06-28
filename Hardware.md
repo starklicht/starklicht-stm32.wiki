@@ -34,6 +34,10 @@ xxx
 
 ## Components
 
+### Price for All
+
+> **Note**: Will add the price of a Starklicht in total here soon.
+
 ### PCB
 
 > **Note**: PCB Documentation is work in progress!
@@ -66,6 +70,8 @@ The Main PCB is the controlling unit. The Driver PCB's connect to the three diff
 | Cables and Connectors for LED and Buttons | approx. 10x | 0,99€ for 10 | https://s.click.aliexpress.com/e/_olKrh9U |
 | Optional for quick LED change (RGB + Temp in one cable) | - | 1,99€ | https://s.click.aliexpress.com/e/_opXZgh0 |
 | Bluetooth Module (e.g., for app control) | - | 3,99€ | https://s.click.aliexpress.com/e/_oDjaQMS |
+
+Total for additional Components: approx. `62,25€`
 
 ## Pinout and Wiring
 
