@@ -1,6 +1,6 @@
 ## Overview 🛠️
 
-⬇️💾 [Download Hardware files on Cults3D(https://cults3d.com/de/modell-3d/gadget/starklicht)
+⬇️💾 [Download Hardware files on Cults3D](https://cults3d.com/de/modell-3d/gadget/starklicht)
 
 This is a WIP document. We are adding circuit diagrams etc in the next days.
 
