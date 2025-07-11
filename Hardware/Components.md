@@ -20,13 +20,13 @@ This section lists the off-the-shelf components required for the Starklicht proj
 | Heatsink | 1x | 12,89€ | [AliExpress](https://s.click.aliexpress.com/e/_on2E0BM) |
 | 80mm Fan | 1x | 4,89€ | [AliExpress](https://s.click.aliexpress.com/e/_olkT2km) |
 | Potentiometer | 4x | 2,35€ | [AliExpress](https://s.click.aliexpress.com/e/_onYGbyi) |
-| Knobs for Potentiometer | 4x | 2,49€ (price for 5) / 0,99€ per piece | [AliExpress Option 1](https://s.click.aliexpress.com/e/_okDuWls) <br> [AliExpress Option 2](https://s.click.aliexpress.com/e/_opUH0wi) |
+| Knobs for Potentiometer | 4x | 2,49€ (for 5 pcs) | [Option 1](https://s.click.aliexpress.com/e/_okDuWls) / [Option 2](https://s.click.aliexpress.com/e/_opUH0wi) |
 | On/Off Switch | 1x | 0,61€ | [AliExpress](https://de.aliexpress.com/item/1005008207504066.html) |
-| Program Switch | 4x | (price unknown, link to be updated) | [AliExpress](https://s.click.aliexpress.com/e/_opUH0wi) |
+| Program Switch | 4x | TBD | Link TBD |
 | V-Mount Adapter | 1x | 16,19€ | [AliExpress](https://s.click.aliexpress.com/e/_oClvyRk) |
-| Alternative: 18V Power Tool Battery (e.g., Bosch, Milwaukee) | (OPTIONAL) | - | - |
-| Cables and Connectors for LED and Buttons | approx. 10x | 0,99€ for 10 | [AliExpress](https://s.click.aliexpress.com/e/_olKrh9U) |
-| Optional for quick LED change (RGB + Temp in one cable) | - | 1,99€ | [AliExpress](https://s.click.aliexpress.com/e/_opXZgh0) |
-| Bluetooth Module (e.g., for app control) | - | 3,99€ | [AliExpress](https://s.click.aliexpress.com/e/_oDjaQMS) |
+| 18V Power Tool Battery (alternative) | 1x (optional) | Variable | Local store |
+| Cables and Connectors | ~10x | 0,99€ (for 10) | [AliExpress](https://s.click.aliexpress.com/e/_olKrh9U) |
+| Quick LED Cable (optional) | 1x | 1,99€ | [AliExpress](https://s.click.aliexpress.com/e/_opXZgh0) |
+| Bluetooth Module (optional) | 1x | 3,99€ | [AliExpress](https://s.click.aliexpress.com/e/_oDjaQMS) |
 
 **Total for additional Components: approx. `62,25€`**
