@@ -105,7 +105,6 @@ For detailed instructions on Hardware (PCBs, Wiring, Housing), refer to the Wiki
 This project utilizes the following open-source libraries:
 
 - **u8g2:** A monochrome graphics library for OLEDs and LCDs.
-  - License: [BSD 2-Clause](LICENSES/U8G2_LICENSE.txt)
 
 ---
 ## ✉️ Messaging Protocol
@@ -259,7 +258,7 @@ See `CONTRIBUTING.md` for guidelines.
 
 ## 📄 License
 
-GLP3.0 – see [LICENSE](LICENSE) for details.
+GLP3.0 – see [LICENSE](https://github.com/starklicht/starklicht-stm32/blob/main/LICENSE.md) for details.
 
 ---
 
